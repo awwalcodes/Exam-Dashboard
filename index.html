@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam dashboard</title>
+
+
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+</head>
+<body>
+
+    <aside class="nav">
+        <div class="logo">
+            <img src="assets/logo.png" alt="">
+        </div>
+
+        <div class="nav-links">
+            <a href="#"><span class="material-symbols-rounded">
+                dashboard
+                </span> Dashboard</a>
+            <a href="#" class="active"><span class="material-symbols-rounded">
+                assessment
+                </span> Exams</a>
+            <a href="#"><span class="material-symbols-rounded">
+                group
+                </span> Students</a>
+            <a href="#"><span class="material-symbols-rounded">
+                bar_chart
+                </span> Results</a>
+            <a href="#"><span class="material-symbols-rounded">
+                settings
+                </span> Settings
+            </a>
+        </div>
+
+
+    </aside>
+
+       
+
+    <div class="main">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <img src="assets/logo.png" alt="">
+            </div>
+
+            <h1>Exams Dashboard</h1>
+            
+            
+
+            <div class="user">
+                <img src="assets/user.jpg" alt="">
+                <p>John Doe</p>
+            </div>
+            <!-- mobile nav toggle (appears on small screens) -->
+            <label for="sidebar-active" class="open-sidebar" aria-hidden="false">
+                <span class="material-symbols-rounded">menu</span>
+            </label>
+        </header>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+            <input type="checkbox" id="sidebar-active">
+
+            <div class="links-container">
+                <label for="sidebar-active" class="close-sidebar">
+                    <span class="material-symbols-rounded">close</span>
+                </label>
+
+                <a href="#"><span class="material-symbols-rounded">dashboard</span> Dashboard</a>
+                <a href="#" class="active"><span class="material-symbols-rounded">assessment</span> Exams</a>
+                <a href="#"><span class="material-symbols-rounded">group</span> Students</a>
+                <a href="#"><span class="material-symbols-rounded">bar_chart</span> Results</a>
+                <a href="#"><span class="material-symbols-rounded">settings</span> Settings</a>
+            </div>
+        </div>
+
+        <!-- Dashboard content -->
+
+        <div class="main-intro">
+            <div class="intro-text">
+                
+                <p>You're viewing the exams of <strong>John Doe</strong></p>
+
+            </div>
+            
+
+            <button class="btn">View other students<span class="material-symbols-rounded">
+                stat_minus_1
+                </span></button>
+            
+        </div>
+
+        <div class="metrics">
+            <div class="metric-card">
+                <div class="metric-span">
+                    <span class="material-symbols-rounded">assessment</span>
+                </div>
+                <p>Total Exams</p>
+                <h2>10</h2>
+            </div>
+
+            <!-- Second card -->
+            <div class="metric-card">
+                <div class="metric-span">
+                    <span class="material-symbols-rounded">social_leaderboard</span>
+                </div>
+                <p>Total Score</p>
+                <h2>200</h2>
+            </div>
+
+            <!-- Third card -->
+            <div class="metric-card">
+                <div class="metric-span">
+                    <span class="material-symbols-rounded">people</span>
+                </div>
+                <p>Total Students</p>
+                <h2>50</h2>
+            </div>
+
+            <!-- Fourth card -->
+            <div class="metric-card">
+                <div class="metric-span">
+                    <span class="material-symbols-rounded">school</span>
+                </div>
+                <p>Total Subjects</p>
+                <h2>25</h2>
+            </div>
+        </div> 
+
+        <div class="table-section">
+
+        
+        
+            <div class="result-table">
+
+                <div class="table-title">
+                    <h2>Exam Results</h2>
+                    <div class="actions">
+                        <button class="btn"> Filter <span class="material-symbols-rounded">
+                            tune
+                        </span></button>
+                        <button class="btn">Export <span class="material-symbols-rounded">
+                            download
+                        </span></button>
+                    </div>
+                </div>
+
+                <div class="table-scroll-wrapper">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>CA score</th>
+                                <th>Exam score</th>
+                                <th>Total</th>
+                                <th>Grade</th>
+                                <th>Remarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mathematics</td>
+                                <td>20</td>
+                                <td>65</td>
+                                <td>85</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                            <!-- Second row -->
+                            <tr>
+                                <td>Science</td>
+                                <td>10</td>
+                                <td>60</td>
+                                <td>70</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                            <!-- Third row -->
+                            <tr>
+                                <td>History</td>
+                                <td>20</td>
+                                <td>80</td>
+                                <td>100</td>
+                                <td>B</td>
+                                <td>Very Good</td>
+                            </tr>
+                            <!-- Fourth row -->
+                            <tr>
+                                <td>Geography</td>
+                                <td>20</td>
+                                <td>75</td>
+                                <td>95</td>
+                                <td>C</td>
+                                <td>Good</td>
+                            </tr>
+                            <!-- Fifth row -->
+                            <tr>
+                                <td>English</td>
+                                <td>2023-10-20</td>
+                                <td>88</td>
+                                <td>90</td>
+                                <td>A</td>
+                                <td>Excellent</td> 
+                            </tr>
+                            <!-- Sixth row -->
+                            <tr>
+                                <td>Computer Science Exam</td>
+                                <td>2023-10-25</td>
+                                <td>92</td>
+                                <td>95</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                            <!-- Seventh row -->
+                            <tr>
+                                <td>Physical Education Exam</td>
+                                <td>2023-10-30</td>
+                                <td>85</td>
+                                <td>90</td>
+                                <td>A</td>
+                                <td>Excellent</td>
+                            </tr>
+                            <!-- Eighth row -->
+                            <tr>
+                                <td>Art Exam</td>
+                                <td>2023-11-04</td>
+                                <td>78</td>
+                                <td>85</td>
+                                <td>B</td>
+                                <td>Very Good</td>
+                            </tr>
+                            <!-- Ninth row -->
+                            <tr>
+                                <td>Music Exam</td>
+                                <td>2023-11-10</td>
+                                <td>80</td>
+                                <td>85</td>
+                                <td>B</td>
+                                <td>Very Good</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <div class="attendance-overview">
+                <h2>Attendance Overview</h2>
+                <div class="progress-chart">
+                    <p>Mathematics</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 90%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>English</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 75%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Chemistry</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 80%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Physics</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 90%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Biology</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 85%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>History</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 60%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Music</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 70%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Civic Education</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 100%;" ></div>
+                    </div>
+                </div>
+
+                <div class="progress-chart">
+                    <p>Mathematics</p>
+                    <div class="chart maths">
+                        <div class="maths-progress" style="width: 75%;" ></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

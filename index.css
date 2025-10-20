@@ -1,0 +1,423 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Work Sans', sans-serif;
+}
+
+body {
+    background-color: #e9ebed;
+    display: flex;
+    flex-direction: row;
+}
+
+aside {
+    width: 250px;
+    background-color: #201225;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    position: fixed;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(211, 193, 207);
+    padding: 0.7rem 1rem;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 500;
+}
+
+a:hover{
+    color: white;
+    transition: 0.3s;
+}
+
+.active{
+    background-color: #a254e7;
+    color: white;
+}
+
+
+.main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 5rem;
+    width: 100%;
+    background-color: white;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+header .logo {
+    display: none
+}
+
+header h1 {
+    font-size: 1.5rem;
+    flex: 1 1 auto; /* allow title to grow so profile and icon sit to the right */
+}
+
+
+.logo {
+    width: 150px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: gray;
+}
+
+.user p {
+    font-weight: 600;
+}
+
+/* hide header open button on larger screens; it's shown in the mobile media query */
+header .open-sidebar{ display: none }
+
+.mobile-nav {
+    display: none;
+}
+
+
+.main-intro {
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.metrics {
+    display: flex;
+    padding: 2rem;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.metric-card {
+    background-color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.metric-span {
+    width: 40px;
+    height: 40px;
+    background-color: #F3E5FF;
+    color: #8700FE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+/* Table Section Layout - Desktop First */
+.table-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; 
+    padding: 2rem;
+}
+
+.result-table,
+.attendance-overview {
+    background-color: #ffffff; /* --card-background */
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.result-table {
+    width: 75%;
+    
+}
+
+.data {
+    width: 100%;
+    min-width: 600px;
+    background-color: white;
+    overflow-x: auto;
+}
+
+.attendance-overview {
+    width: 23%;
+}
+
+/* Table Title and Actions */
+.table-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.table-title h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 15px;
+    border: 1px solid #8700FE; /* --primary-color */
+    border-radius: 4px;
+    background-color: white;
+    color: #8700FE; /* --primary-color */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    background-color: #F3E5FF;
+    color: #8700FE;
+}
+
+/* Attendance Overview (Basic Progress Bar Styling) */
+.attendance-overview h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.progress-chart p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.chart {
+    height: 10px;
+    background-color: #F3E5FF;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.maths-progress {
+    height: 100%;
+    background-color: #8700FE; /* --secondary-color */
+    transition: width 0.5s ease-in-out;
+}
+
+
+
+
+tbody tr:nth-child(even) {
+  background-color: #f9f4fe;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+thead {
+    background-color: #f3e5ff;
+}
+
+tr, th, td {
+    padding: 12px 15px;
+}
+
+tr:hover {
+    background-color: #f3e5ff;
+}
+
+/*Mobile Responsiveness */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    aside {
+        display: none;
+    }
+    .main {
+        margin: 0;
+        width: 100%;
+    }
+
+    .header {
+        background-color: #201225;
+    }
+
+    .header .logo {
+        display: block;
+        width: 100px;
+    }
+
+    .header h1, .header p, .user{
+        display: none;
+    }
+
+    .mobile-nav {
+        display: flex;
+        flex-direction: column;
+        background-color: #201225;
+        color: white;
+        position: absolute;
+        top: 5px;
+        left: 0;
+        width: 100%;
+        padding-top: 4rem ;
+    }
+
+    .main-intro {
+        padding: 1rem;
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .metrics {
+        flex-direction: column;
+        flex-wrap: wrap;
+        padding: 1rem;
+    }
+
+    .table-section {
+        flex-direction: column;
+        padding: 1rem;
+        
+
+    }
+
+    .table-scroll-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        
+    }
+
+    
+
+    .table-title {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .data {
+        border-collapse: collapse;      
+        
+        
+    }
+
+    .attendance-overview, .result-table {
+        width: 100%;
+         
+    }
+    /* --- mobile nav styles (header toggle + collapsible links) --- */
+    /* hide any default .mobile-nav open button on desktop; style header label here */
+    header .open-sidebar,
+    .mobile-nav .open-sidebar{
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        background: #ffffff;
+        color: #8700FE;
+        border-radius: 8px;
+        box-shadow: 0 6px 18px rgba(13,12,20,0.06);
+        cursor: pointer;
+        font-size: 1.4rem;
+    }
+
+    /* header placement: sit after profile with small gap */
+    header .open-sidebar{ margin-left: 12px }
+
+    /* mobile nav container and hidden checkbox */
+    .mobile-nav{ display: block; }
+    .mobile-nav input#sidebar-active{ position: absolute; opacity: 0; width: 0; height: 0; pointer-events: none }
+
+    .mobile-nav .links-container{
+        width: 100%;
+        
+        color: rgb(211, 193, 207);
+        
+        margin-top: 0;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 320ms cubic-bezier(.22,.98,.28,1), padding 200ms ease;
+        padding: 0 0;
+        box-shadow: 0 8px 30px rgba(13,12,20,0.06);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-nav input#sidebar-active:checked ~ .links-container{
+        max-height: 480px;
+        padding: 12px;
+    }
+
+    .mobile-nav .close-sidebar{ display:flex; justify-content:flex-end; color:#fff; cursor:pointer; padding-bottom:6px }
+    .mobile-nav .links-container a{ padding:10px 8px; display:flex; gap:12px; align-items:center; color:rgb(211,193,207); text-decoration:none; border-radius:6px }
+    .mobile-nav .links-container a:hover{ background: rgba(255,255,255,0.04); color:#fff }
+    .mobile-nav .links-container a.active{ background: #a254e7; color:#fff }
+
+}
+
+
+
+
+
+
+
+
